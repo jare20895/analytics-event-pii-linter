@@ -1,0 +1,23 @@
+version: 1
+events:
+  - name: consent_updated
+    description: Consent choice changed.
+    purpose: Record consent
+    retention_days: 365
+    properties:
+      - name: email_hash
+        type: string
+        description: Salted hash of the email address.
+      - name: query_length
+        type: integer
+        description: Number of characters in the search query.
+      - name: ip_address_masked
+        type: string
+  - name: empty_event
+    description: Has no properties yet.
+    purpose: Placeholder
+    retention_days: 30
+  - name: retention_zero
+    description: Retention given as zero.
+    purpose: Test
+    retention_days: 0

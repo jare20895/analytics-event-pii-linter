@@ -1,0 +1,81 @@
+{
+  "events": 4,
+  "summary": {
+    "high": 4,
+    "medium": 4,
+    "low": 2,
+    "total": 10
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "event": "checkout_started",
+      "property": null,
+      "rule": "missing-purpose",
+      "message": "no purpose recorded for this event"
+    },
+    {
+      "severity": "high",
+      "event": "checkout_started",
+      "property": "card_last4",
+      "rule": "pii-name",
+      "message": "name suggests financial identifier"
+    },
+    {
+      "severity": "high",
+      "event": "page_viewed",
+      "property": "user_email",
+      "rule": "pii-name",
+      "message": "name suggests email address"
+    },
+    {
+      "severity": "high",
+      "event": "signup_completed",
+      "property": null,
+      "rule": "missing-retention",
+      "message": "no retention period recorded"
+    },
+    {
+      "severity": "medium",
+      "event": "checkout_started",
+      "property": null,
+      "rule": "long-retention",
+      "message": "retention is over 730 days; record the justification"
+    },
+    {
+      "severity": "medium",
+      "event": "checkout_started",
+      "property": "referrer",
+      "rule": "url",
+      "message": "URL may include query strings that carry personal data"
+    },
+    {
+      "severity": "medium",
+      "event": "page_viewed",
+      "property": "page_url",
+      "rule": "url",
+      "message": "URL may include query strings that carry personal data"
+    },
+    {
+      "severity": "medium",
+      "event": "search_performed",
+      "property": "search_query",
+      "rule": "free-text",
+      "message": "free-text value may contain personal data"
+    },
+    {
+      "severity": "low",
+      "event": "signup_completed",
+      "property": null,
+      "rule": "missing-description",
+      "message": "no description recorded"
+    },
+    {
+      "severity": "low",
+      "event": "signup_completed",
+      "property": "device_id",
+      "rule": "pii-name",
+      "message": "name suggests persistent identifier"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+version: 1
+events:
+  - description: An event with no name.
+    purpose: Test
+    retention_days: 30

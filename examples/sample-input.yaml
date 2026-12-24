@@ -1,0 +1,38 @@
+version: 1
+events:
+  - name: search_performed
+    description: A shopper searched the catalog.
+    purpose: Measure search quality
+    retention_days: 90
+    properties:
+      - name: search_query
+        type: string
+        description: Free text the shopper typed.
+      - name: product_id
+        type: string
+        description: Catalog identifier.
+  - name: page_viewed
+    description: A page was viewed.
+    purpose: Understand content use
+    retention_days: 395
+    properties:
+      - name: page_url
+        type: string
+        format: url
+      - name: user_email
+        type: string
+  - name: signup_completed
+    purpose: Count sign-ups
+    properties:
+      - name: plan_name
+        type: string
+      - name: device_id
+        type: string
+  - name: checkout_started
+    description: The shopper started checkout.
+    retention_days: 2555
+    properties:
+      - name: card_last4
+        type: string
+      - name: referrer
+        type: string
